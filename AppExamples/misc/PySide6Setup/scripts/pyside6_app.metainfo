@@ -1,0 +1,26 @@
+{
+    "display_name": "PySide6 Demo",
+    "folded_blocks": [],
+    "icon": "",
+    "iinspect_condition": "",
+    "interactive": false,
+    "main_menu_path": {
+        "anchor": {
+            "item": "macro",
+            "submenu": [],
+            "type": "command"
+        },
+        "script": "userscript.pyside6_app__aa678076_a178_4f1c_b860_1603e86081ac",
+        "submenu": [
+            "App Examples",
+            "misc",
+            "PySide6Setup"
+        ]
+    },
+    "multicreation_script": false,
+    "script_check_type": "none",
+    "script_element_type": "none",
+    "show_in_iinspect": false,
+    "show_in_menu": true,
+    "uuid": "34b5859f-bcc6-4291-9da6-be7856ead26e"
+}

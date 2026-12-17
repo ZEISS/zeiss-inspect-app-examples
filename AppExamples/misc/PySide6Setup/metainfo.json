@@ -1,0 +1,29 @@
+{
+    "author": "Carl Zeiss GOM Metrology GmbH",
+    "business-category": "minor",
+    "compatible-software": [
+        "ZEISS INSPECT Optical 3D",
+        "ZEISS INSPECT X-Ray",
+        "ZEISS INSPECT CMM",
+        "ZEISS INSPECT VMM",
+        "ZEISS CORRELATE"
+    ],
+    "description": "Example demonstrating how to run a PySide6 GUI using wheels from the ZEISS INSPECT wheel cache",
+    "labels": [],
+    "licensing": {
+        "licenses": [],
+        "product-codes": []
+    },
+    "python-version": "3.14.x",
+    "software-revision": "0000",
+    "software-version": "ZEISS INSPECT 2027",
+    "tags": [
+        "PySide6",
+        "Qt",
+        "GUI"
+    ],
+    "technical-category": "App Examples",
+    "title": "PySide6Setup",
+    "uuid": "aa678076-a178-4f1c-b860-1603e86081ac",
+    "version": "1.0.0"
+}
