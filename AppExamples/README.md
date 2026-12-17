@@ -71,6 +71,7 @@ Users may utilize these examples at their own risk, and ZEISS assumes no liabili
 | <a id="IPCWebsocketExample">IPCWebsocketExample</a><br>[view](misc/IPCWebsocketExample/doc/Documentation.md)  | Example for triggering command execution via WebSocket protocol | |  | ZEISS INSPECT 2023 | [![Static Badge](https://img.shields.io/badge/import-blue)](#import)<br> |
 | <a id="PointPixelTransformations">PointPixelTransformations</a><br>[view](misc/PointPixelTransformations/doc/Documentation.md)  / [download](https://software-store.zeiss.com/products/apps/point-pixel-transformations) | This example demonstrates how to find the 2D pixel coordinates of a 3D point coordinate and vice versa. | [2)](#example-projects)  | [API](https://zeiss.github.io/zeiss-inspect-app-api/2025/python_api/python_api.html#gom-api-imaging)<br> | ZEISS INSPECT 2023 | [![Static Badge](https://img.shields.io/badge/measurement-blue)](#measurement)<br>[![Static Badge](https://img.shields.io/badge/reference--points-blue)](#reference-points)<br> |
 | <a id="ProgressBar">ProgressBar</a><br>[view](misc/ProgressBar/doc/Documentation.md)  / [download](https://software-store.zeiss.com/products/apps/progress-bar) | This example shows how to display a progress bar at the bottom of the ZEISS INSPECT main window | |  | ZEISS INSPECT 2025 |  |
+| <a id="PySide6Setup">PySide6Setup</a><br>[view](misc/PySide6Setup/doc/Documentation.md)  | Example demonstrating how to run a PySide6 GUI using wheels from the ZEISS INSPECT wheel cache | |  | ZEISS INSPECT 2027 | [![Static Badge](https://img.shields.io/badge/PySide6-blue)](#PySide6)<br>[![Static Badge](https://img.shields.io/badge/Qt-blue)](#Qt)<br>[![Static Badge](https://img.shields.io/badge/GUI-blue)](#GUI)<br> |
 | <a id="PytestTemplate">PytestTemplate</a><br>[view](misc/PytestTemplate/doc/Documentation.md)  | App template for running integration tests and unit tests with coverage using pytest | | [HowTo](https://zeiss.github.io/zeiss-inspect-app-api/2027/howtos/testing_apps/testing_apps.html)<br> | ZEISS INSPECT 2027 | [![Static Badge](https://img.shields.io/badge/testing-blue)](#testing)<br> |
 | <a id="Pywin32Example">Pywin32Example</a><br>[view](misc/Pywin32Example/doc/Documentation.md)  | Example demonstrating how to use the pywin32 package in a ZEISS INSPECT App | |  | ZEISS INSPECT 2027 | [![Static Badge](https://img.shields.io/badge/pywin32-blue)](#pywin32)<br>[![Static Badge](https://img.shields.io/badge/windows-blue)](#windows)<br>[![Static Badge](https://img.shields.io/badge/python-blue)](#python)<br> |
 | <a id="SQLExample">SQLExample</a><br>[view](misc/SQLExample/doc/Documentation.md)  | Example for SQL Database Access | |  | ZEISS INSPECT 2023 | [![Static Badge](https://img.shields.io/badge/sql--database-blue)](#sql-database)<br>[![Static Badge](https://img.shields.io/badge/project--keywords-blue)](#project-keywords)<br> |
@@ -146,6 +147,21 @@ Users may utilize these examples at their own risk, and ZEISS assumes no liabili
 [Download Example Projects App](https://software-store.zeiss.com/products/apps/example-projects)
 
 ## Tag Index
+
+<a name="GUI"></a>![Static Badge](https://img.shields.io/badge/GUI-blue)
+
+* [PySide6Setup](#PySide6Setup)
+
+
+<a name="PySide6"></a>![Static Badge](https://img.shields.io/badge/PySide6-blue)
+
+* [PySide6Setup](#PySide6Setup)
+
+
+<a name="Qt"></a>![Static Badge](https://img.shields.io/badge/Qt-blue)
+
+* [PySide6Setup](#PySide6Setup)
+
 
 <a name="api"></a>![Static Badge](https://img.shields.io/badge/api-blue)
 
