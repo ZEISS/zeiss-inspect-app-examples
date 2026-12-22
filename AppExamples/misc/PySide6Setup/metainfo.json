@@ -15,6 +15,12 @@
         "product-codes": []
     },
     "python-version": "3.14.x",
+    "references": [
+        [
+            "HowTo",
+            "https://zeiss.github.io/zeiss-inspect-app-api/2027/howtos/using_gui_libraries/using_gui_libraries.html"
+        ]
+    ],
     "software-revision": "0000",
     "software-version": "ZEISS INSPECT 2027",
     "tags": [
